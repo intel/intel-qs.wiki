@@ -8,18 +8,16 @@ $ mkdirbuild; cd build
 $ cmake -DIqsPython=OFF ..
 $ make
 ```
-
-To add the examples, from the folder `$REPO/build/` just run:
+To add all examples to the compilation process, from folder `$REPO/build/` just run:
 ```bash
 $ cmake -DBuildExamples=ON ..
 $ make
 ```
-
-Executable files are generated in folder `$REPO/examples/bin/`.
+Executable files will be generated in folder `$REPO/examples/bin/`.
 
 ### How to add a new example?
 
 Write your C++ main function and add it to folder `$REPO/examples/`.
 Modify `$REPO/examples/CMakeLists.txt` by adding the instructions to compile it.
 If unfamiliar with CMake, give a look and simply reproduce the instructions needed to compile any of the other examples.
-Finally, remember to select option `-DBuildExamples=ON` when calling CMake.
+Finally, remember to select option `-DBuildExamples=ON` when running the CMake command.
