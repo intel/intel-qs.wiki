@@ -9,10 +9,10 @@ $ cmake -DIqsPython=OFF ..
 $ make
 ```
 
-To add the examples, from the `$REPO/build/` folder just run:
+To add the examples, from the folder `$REPO/build/` just run:
 ```bash
 $ cmake -DBuildExamples=ON ..
 $ make
 ```
 
-Executable files are generated in `$REPO/examples/bin/` folder.
+Executable files are generated in folder `$REPO/examples/bin/`.
