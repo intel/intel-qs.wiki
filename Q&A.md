@@ -1,4 +1,4 @@
-> How to compile the examples?  
+# How to compile the examples?
 
 The examples are contained in folder $REPO/examples.
 You have to add the option -DBuild Examples=ON to the cmake command.  
