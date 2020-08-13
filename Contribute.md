@@ -1,5 +1,5 @@
 Temporary process to contribute.
-A more detailed process will be added shortly.
+A more detailed process will be added.
 
 * Clone this repository or fork it. Create a new branch and add your modifications.
 * Remember to add unit tests to verify the desired behavior of the new features or methods.
