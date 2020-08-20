@@ -10,4 +10,4 @@ Please resolve the merge conflicts.
 * The IQS team will help with the revision of the pull-request.
 
 To facilitate the review consider starting with small contributions (a couple files and ~100 lines).  
-For contributions that requires substantial changes or changes in many files, please contact the development team to discuss the most effective strategy.
+For contributions that require substantial changes or changes in many files, please contact the IQS team to discuss the most effective strategy.
